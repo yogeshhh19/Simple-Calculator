@@ -1,0 +1,48 @@
+   body{
+            background-color: rgb(24, 23, 23);
+            background-image: url(math.jpeg);
+            background-size:100%;
+        }
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top:10%;
+        }
+    .calculator{
+        background-color: rgb(40, 39, 39);
+        padding: 20px;
+        border-radius: 20px;
+        border-color:;
+    }
+    .calculator form input{
+        border:0;
+        outline: 0;
+        width: 120px;
+        height:100px;
+        border-radius: 10px;
+        box-shadow: -8px -8px 15px rgba(255,255,255,0.1),5px 5px 15px rgba(0,0,0,0.2);
+        background: transparent;
+        font-size: 40px;
+        color:azure;
+        cursor: pointer;
+        margin: 10px;
+    }
+    .calculator form input:hover{
+        color: chocolate;
+    }
+    form .display{
+        display: flex;
+        justify-content: flex-end;
+        margin: 20px 0;
+    }
+    form .display input{
+        text-align: right;
+        flex: 1;
+        font-size: 45px;
+        background-color: rgb(101, 158, 67);
+        color: black;
+    }
+    form input.equal{
+        width:270px;
+    }
